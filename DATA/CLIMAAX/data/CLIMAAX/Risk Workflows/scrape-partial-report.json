@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-11-18T12:04:19.541Z",
+  "startUrl": "https://handbook.climaax.eu/notebooks/workflows/floods.html",
+  "discovered": 76,
+  "selected": 1,
+  "saved": [
+    {
+      "title": "River floods workflow methodology",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/02_River_flooding/Risk_workflow_description_FLOOD_RIVER.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (flood maps)/River floods workflow methodology.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 8761
+    }
+  ],
+  "skipped": [],
+  "failed": [],
+  "finishedAt": "2026-11-18T12:04:21.670Z"
+}

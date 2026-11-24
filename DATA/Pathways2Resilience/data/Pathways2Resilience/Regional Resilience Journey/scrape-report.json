@@ -1,0 +1,116 @@
+{
+  "sourceUrl": "https://www.pathways2resilience.eu/regional-resilience-journey",
+  "startedAt": "2026-11-18T14:00:42.539Z",
+  "discovered": 21,
+  "selected": 21,
+  "saved": [
+    {
+      "key": "PREPARE THE GROUND/About",
+      "file": "03 - PREPARE THE GROUND/About.md",
+      "textLength": 4782,
+      "accordionTasks": 0,
+      "tables": 1,
+      "images": 0
+    },
+    {
+      "key": "BUILD A SHARED VISION/About",
+      "file": "04 - BUILD A SHARED VISION/About.md",
+      "textLength": 5660,
+      "accordionTasks": 0,
+      "tables": 1,
+      "images": 0
+    },
+    {
+      "key": "DESIGN PATHWAYS/About",
+      "file": "05 - DESIGN PATHWAYS/About.md",
+      "textLength": 6480,
+      "accordionTasks": 0,
+      "tables": 1,
+      "images": 0
+    },
+    {
+      "key": "PLANS & STATEGIES/About",
+      "file": "06 - PLANS & STATEGIES/About.md",
+      "textLength": 11,
+      "accordionTasks": 0,
+      "tables": 0,
+      "images": 0
+    },
+    {
+      "key": "PLANS & STATEGIES/How",
+      "file": "06 - PLANS & STATEGIES/How.md",
+      "textLength": 11,
+      "accordionTasks": 0,
+      "tables": 0,
+      "images": 0
+    }
+  ],
+  "skipped": [
+    {
+      "key": "A JUST CLIMATE TRANSITION/Overview",
+      "file": "01 - A JUST CLIMATE TRANSITION/index.md"
+    },
+    {
+      "key": "ENABLING CONDITIONS/Overview",
+      "file": "02 - ENABLING CONDITIONS/index.md"
+    },
+    {
+      "key": "ENABLING CONDITIONS/About",
+      "file": "02 - ENABLING CONDITIONS/About.md"
+    },
+    {
+      "key": "ENABLING CONDITIONS/How",
+      "file": "02 - ENABLING CONDITIONS/How.md"
+    },
+    {
+      "key": "ENABLING CONDITIONS/Tools",
+      "file": "02 - ENABLING CONDITIONS/Tools.md"
+    },
+    {
+      "key": "PREPARE THE GROUND/Overview",
+      "file": "03 - PREPARE THE GROUND/index.md"
+    },
+    {
+      "key": "PREPARE THE GROUND/How",
+      "file": "03 - PREPARE THE GROUND/How.md"
+    },
+    {
+      "key": "PREPARE THE GROUND/Tools",
+      "file": "03 - PREPARE THE GROUND/Tools.md"
+    },
+    {
+      "key": "BUILD A SHARED VISION/Overview",
+      "file": "04 - BUILD A SHARED VISION/index.md"
+    },
+    {
+      "key": "BUILD A SHARED VISION/How",
+      "file": "04 - BUILD A SHARED VISION/How.md"
+    },
+    {
+      "key": "BUILD A SHARED VISION/Tools",
+      "file": "04 - BUILD A SHARED VISION/Tools.md"
+    },
+    {
+      "key": "DESIGN PATHWAYS/Overview",
+      "file": "05 - DESIGN PATHWAYS/index.md"
+    },
+    {
+      "key": "DESIGN PATHWAYS/How",
+      "file": "05 - DESIGN PATHWAYS/How.md"
+    },
+    {
+      "key": "DESIGN PATHWAYS/Tools",
+      "file": "05 - DESIGN PATHWAYS/Tools.md"
+    },
+    {
+      "key": "PLANS & STATEGIES/Overview",
+      "file": "06 - PLANS & STATEGIES/index.md"
+    },
+    {
+      "key": "PLANS & STATEGIES/Tools",
+      "file": "06 - PLANS & STATEGIES/Tools.md"
+    }
+  ],
+  "failed": [],
+  "finishedAt": "2026-11-18T14:00:44.447Z"
+}

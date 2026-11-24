@@ -1,0 +1,107 @@
+{
+  "source": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-1-0",
+  "mode": "failed-only",
+  "expectedSubsections": 37,
+  "selectedLimit": 37,
+  "createdAt": "2026-11-18T10:44:01.804Z",
+  "completed": [
+    {
+      "title": "2.7 Assessing climate change risks and vulnerabilities: Self check",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-2-check",
+      "file": "data/UAST/2. Assessing climate change risks and vulnerabilities/2.7 Assessing climate change risks and vulnerabilities- Self check.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 0,
+      "lists": 1,
+      "tables": 0,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 0,
+      "characters": 466
+    },
+    {
+      "title": "3.3 Identifying adaptation options: Self check",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-3-check",
+      "file": "data/UAST/3. Identifying adaptation options/3.3 Identifying adaptation options- Self check.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 0,
+      "lists": 1,
+      "tables": 0,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 0,
+      "characters": 237
+    },
+    {
+      "title": "4.4 Assessing and selecting adaptation options: Self check",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-4-check",
+      "file": "data/UAST/4. Assessing and selecting adaptation options/4.4 Assessing and selecting adaptation options- Self check.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 0,
+      "lists": 1,
+      "tables": 0,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 0,
+      "characters": 377
+    },
+    {
+      "title": "5.2 Finding examples of adaptation action plans",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-5-2",
+      "file": "data/UAST/5. Implementing adaptation/5.2 Finding examples of adaptation action plans.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 88,
+      "lists": 0,
+      "tables": 1,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 0,
+      "characters": 1778
+    },
+    {
+      "title": "5.5 Implementing adaptation: Self check",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-5-check",
+      "file": "data/UAST/5. Implementing adaptation/5.5 Implementing adaptation- Self check.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 0,
+      "lists": 1,
+      "tables": 0,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 0,
+      "characters": 297
+    },
+    {
+      "title": "6.3 Finding examples of adaptation monitoring indicators",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-6-3",
+      "file": "data/UAST/6. Monitoring and evaluating adaptation/6.3 Finding examples of adaptation monitoring indicators.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 3,
+      "lists": 0,
+      "tables": 0,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 1,
+      "characters": 1290
+    },
+    {
+      "title": "6.5 Monitoring and evaluating adaptation: Self check",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-6-check",
+      "file": "data/UAST/6. Monitoring and evaluating adaptation/6.5 Monitoring and evaluating adaptation- Self check.md",
+      "extractionMethod": "content-column",
+      "paragraphs": 0,
+      "lists": 1,
+      "tables": 0,
+      "mergedTables": 0,
+      "dynamicTables": 0,
+      "images": 0,
+      "characters": 431
+    }
+  ],
+  "skipped": [
+    {
+      "title": "1.9 Preparing the ground for adaptation: Self check",
+      "url": "https://climate-adapt.eea.europa.eu/en/transnational-national-and-subnational-adaptation/regions-cities-and-towns/urban-ast/step-1-check"
+    }
+  ],
+  "failures": []
+}

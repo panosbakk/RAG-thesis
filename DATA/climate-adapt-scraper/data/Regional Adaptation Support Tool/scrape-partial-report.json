@@ -1,0 +1,23 @@
+{
+  "source": "https://climate-adapt.eea.europa.eu/en/eu-adaptation/adaptation-context/eu-mission-on-adaptation/regional-adaptation-support-tool/step-1-preparing-the-ground-for-adaptation",
+  "mode": "normal",
+  "createdAt": "2026-11-18T11:15:21.386Z",
+  "discovered": 16,
+  "completed": [
+    {
+      "title": "Step 1.1 Building the evidence base",
+      "url": "https://climate-adapt.eea.europa.eu/en/eu-adaptation/adaptation-context/eu-mission-on-adaptation/regional-adaptation-support-tool/step-1-preparing-the-ground-for-adaptation/step-1-1",
+      "file": "data/RAST/Step 1 Preparing the ground for adaptation/Step 1.1 Building the evidence base.md",
+      "characters": 5274,
+      "headings": 7,
+      "lists": 0,
+      "tables": 0,
+      "images": 14,
+      "mergedTables": 0,
+      "contentColumns": 1,
+      "columnsViewContentColumns": 3
+    }
+  ],
+  "skipped": [],
+  "failures": []
+}

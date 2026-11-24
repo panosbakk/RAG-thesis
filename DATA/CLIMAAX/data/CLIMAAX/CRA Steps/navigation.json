@@ -1,0 +1,211 @@
+[
+  {
+    "title": "What is the CLIMAAX Framework?",
+    "url": "https://handbook.climaax.eu/CRA_steps/framework.html",
+    "trail": [
+      "What is the CLIMAAX Framework?"
+    ],
+    "level": 1,
+    "hasChildren": false
+  },
+  {
+    "title": "Before you start",
+    "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/beforeyoustart.html",
+    "trail": [
+      "Before you start"
+    ],
+    "level": 1,
+    "hasChildren": true
+  },
+  {
+    "title": "Principles",
+    "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/principles.html",
+    "trail": [
+      "Before you start",
+      "Principles"
+    ],
+    "level": 2,
+    "hasChildren": false
+  },
+  {
+    "title": "Technical choices",
+    "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/technical_choices.html",
+    "trail": [
+      "Before you start",
+      "Technical choices"
+    ],
+    "level": 2,
+    "hasChildren": false
+  },
+  {
+    "title": "Participatory processes",
+    "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html",
+    "trail": [
+      "Before you start",
+      "Participatory processes"
+    ],
+    "level": 2,
+    "hasChildren": false
+  },
+  {
+    "title": "Scoping",
+    "url": "https://handbook.climaax.eu/CRA_steps/scoping/scoping.html",
+    "trail": [
+      "Scoping"
+    ],
+    "level": 1,
+    "hasChildren": false
+  },
+  {
+    "title": "Risk Exploration",
+    "url": "https://handbook.climaax.eu/CRA_steps/exploration/risk_exploration.html",
+    "trail": [
+      "Risk Exploration"
+    ],
+    "level": 1,
+    "hasChildren": false
+  },
+  {
+    "title": "Risk Analysis",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/risk_analysis.html",
+    "trail": [
+      "Risk Analysis"
+    ],
+    "level": 1,
+    "hasChildren": true
+  },
+  {
+    "title": "CRA Datasets",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/datasets.html",
+    "trail": [
+      "Risk Analysis",
+      "CRA Datasets"
+    ],
+    "level": 2,
+    "hasChildren": true
+  },
+  {
+    "title": "Hazard datasets",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/hazard_data.html",
+    "trail": [
+      "Risk Analysis",
+      "CRA Datasets",
+      "Hazard datasets"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Exposure datasets",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/exposure_data.html",
+    "trail": [
+      "Risk Analysis",
+      "CRA Datasets",
+      "Exposure datasets"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Vulnerability datasets",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/vulnerability_data.html",
+    "trail": [
+      "Risk Analysis",
+      "CRA Datasets",
+      "Vulnerability datasets"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Uncertainties in exposure and vulnerability datasets",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/uncertainties.html",
+    "trail": [
+      "Risk Analysis",
+      "CRA Datasets",
+      "Uncertainties in exposure and vulnerability datasets"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Use of scenarios in CRA",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios.html",
+    "trail": [
+      "Risk Analysis",
+      "Use of scenarios in CRA"
+    ],
+    "level": 2,
+    "hasChildren": true
+  },
+  {
+    "title": "Climate scenarios in the CLIMAAX Toolbox",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios/toolbox.html",
+    "trail": [
+      "Risk Analysis",
+      "Use of scenarios in CRA",
+      "Climate scenarios in the CLIMAAX Toolbox"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Model choice, custom scenarios and storylines",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios/develop.html",
+    "trail": [
+      "Risk Analysis",
+      "Use of scenarios in CRA",
+      "Model choice, custom scenarios and storylines"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Exercise",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios/excercise.html",
+    "trail": [
+      "Risk Analysis",
+      "Use of scenarios in CRA",
+      "Exercise"
+    ],
+    "level": 3,
+    "hasChildren": false
+  },
+  {
+    "title": "Risk workflows",
+    "url": "https://handbook.climaax.eu/CRA_steps/analysis/workflows.html",
+    "trail": [
+      "Risk Analysis",
+      "Risk workflows"
+    ],
+    "level": 2,
+    "hasChildren": false
+  },
+  {
+    "title": "Key Risk Assessment",
+    "url": "https://handbook.climaax.eu/CRA_steps/key_risks/key_risks_assessment.html",
+    "trail": [
+      "Key Risk Assessment"
+    ],
+    "level": 1,
+    "hasChildren": false
+  },
+  {
+    "title": "Monitoring and Evaluation",
+    "url": "https://handbook.climaax.eu/CRA_steps/monitoring/monitoring.html",
+    "trail": [
+      "Monitoring and Evaluation"
+    ],
+    "level": 1,
+    "hasChildren": false
+  },
+  {
+    "title": "Integration in Climate Risk Management",
+    "url": "https://handbook.climaax.eu/CRA_steps/CRM.html",
+    "trail": [
+      "Integration in Climate Risk Management"
+    ],
+    "level": 1,
+    "hasChildren": false
+  }
+]

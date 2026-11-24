@@ -1,0 +1,692 @@
+{
+  "startedAt": "2026-11-18T12:06:20.234Z",
+  "startUrl": "https://handbook.climaax.eu/notebooks/workflows/floods.html",
+  "discovered": 76,
+  "selected": 76,
+  "saved": [
+    {
+      "title": "How to use risk workflows",
+      "url": "https://handbook.climaax.eu/notebooks/workflows_how_to.html",
+      "file": "How to use risk workflows/index.md",
+      "images": 6,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 4705
+    },
+    {
+      "title": "Command line setup",
+      "url": "https://handbook.climaax.eu/notebooks/workflows_how_to/cli.html",
+      "file": "How to use risk workflows/Command line setup.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 8,
+      "articleTextLength": 4011
+    },
+    {
+      "title": "JupyterLab Desktop setup",
+      "url": "https://handbook.climaax.eu/notebooks/workflows_how_to/jupyterlab_desktop.html",
+      "file": "How to use risk workflows/JupyterLab Desktop setup.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 3,
+      "articleTextLength": 5324
+    },
+    {
+      "title": "Docker image",
+      "url": "https://handbook.climaax.eu/notebooks/workflows_how_to/docker.html",
+      "file": "How to use risk workflows/Docker image.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 1,
+      "articleTextLength": 628
+    },
+    {
+      "title": "RIVER & COASTAL FLOODS",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/floods.html",
+      "file": "RIVER & COASTAL FLOODS/index.md",
+      "images": 5,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 2296
+    },
+    {
+      "title": "River floods (flood maps)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/02_River_flooding/FLOOD_RIVER_intro.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (flood maps)/index.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 1252
+    },
+    {
+      "title": "Hazard assessment - river flood maps",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/02_River_flooding/Hazard_assessment_FLOOD_RIVER.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (flood maps)/Hazard assessment - river flood maps.md",
+      "images": 5,
+      "tables": 0,
+      "codeBlocks": 106,
+      "articleTextLength": 50516
+    },
+    {
+      "title": "Risk assessment for river flooding",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/02_River_flooding/Risk_assessment_FLOOD_RIVER.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (flood maps)/Risk assessment for river flooding.md",
+      "images": 8,
+      "tables": 2,
+      "codeBlocks": 80,
+      "articleTextLength": 48781
+    },
+    {
+      "title": "River floods (discharges)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/04_River_discharge_analysis/workflow_description_river_discharges.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (discharges)/index.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 1846
+    },
+    {
+      "title": "Hazard assessment (get data)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/04_River_discharge_analysis/hazard_assessment_get_data.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (discharges)/Hazard assessment (get data).md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 9,
+      "articleTextLength": 9507
+    },
+    {
+      "title": "Hazard assessment (analysis)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/04_River_discharge_analysis/hazard_assessment_discharge_analysis.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (discharges)/Hazard assessment (analysis).md",
+      "images": 7,
+      "tables": 2,
+      "codeBlocks": 100,
+      "articleTextLength": 67089
+    },
+    {
+      "title": "Hazard assessment (validation)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/04_River_discharge_analysis/hazard_assessment_compare_to_observations_GRDC.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (discharges)/Hazard assessment (validation).md",
+      "images": 5,
+      "tables": 4,
+      "codeBlocks": 58,
+      "articleTextLength": 32171
+    },
+    {
+      "title": "Coastal floods",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/01_Coastal_flooding/Risk_workflow_description_FLOOD_COASTAL.html",
+      "file": "RIVER & COASTAL FLOODS/Coastal floods/index.md",
+      "images": 2,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 10700
+    },
+    {
+      "title": "Hazard assessment - coastal water levels",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/01_Coastal_flooding/Hazard_assessment_FLOOD_COASTAL_waterlevel.html",
+      "file": "RIVER & COASTAL FLOODS/Coastal floods/Hazard assessment - coastal water levels.md",
+      "images": 2,
+      "tables": 6,
+      "codeBlocks": 34,
+      "articleTextLength": 22298
+    },
+    {
+      "title": "Hazard assessment - coastal flood maps",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/01_Coastal_flooding/Hazard_assessment_FLOOD_COASTAL_floodmaps.html",
+      "file": "RIVER & COASTAL FLOODS/Coastal floods/Hazard assessment - coastal flood maps.md",
+      "images": 4,
+      "tables": 2,
+      "codeBlocks": 48,
+      "articleTextLength": 37814
+    },
+    {
+      "title": "Risk assessment for coastal flooding",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/01_Coastal_flooding/Risk_assessment_FLOOD_COASTAL.html",
+      "file": "RIVER & COASTAL FLOODS/Coastal floods/Risk assessment for coastal flooding.md",
+      "images": 6,
+      "tables": 2,
+      "codeBlocks": 75,
+      "articleTextLength": 47197
+    },
+    {
+      "title": "Flood building damage and population exposed",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/03_Flood_damage_and_population_exposure/Risk_workflow_description_FLOOD_BUILDING_POPULATION.html",
+      "file": "RIVER & COASTAL FLOODS/Flood building damage and population exposed/index.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 5806
+    },
+    {
+      "title": "Hazard assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/03_Flood_damage_and_population_exposure/Hazard_assessment_FLOOD_BUILDING_POPULATION.html",
+      "file": "RIVER & COASTAL FLOODS/Flood building damage and population exposed/Hazard assessment.md",
+      "images": 6,
+      "tables": 0,
+      "codeBlocks": 8,
+      "articleTextLength": 17788
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/03_Flood_damage_and_population_exposure/Risk_assessment_FLOOD_BUILDING_POPULATION.html",
+      "file": "RIVER & COASTAL FLOODS/Flood building damage and population exposed/Risk assessment.md",
+      "images": 22,
+      "tables": 0,
+      "codeBlocks": 33,
+      "articleTextLength": 94653
+    },
+    {
+      "title": "HEAVY RAINFALL",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/heavy_rainfall.html",
+      "file": "HEAVY RAINFALL/index.md",
+      "images": 2,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 2742
+    },
+    {
+      "title": "Extreme precipitation",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEAVY_RAINFALL/01_Extreme_precipitation/Extreme_precipitation_Intro.html",
+      "file": "HEAVY RAINFALL/Extreme precipitation/index.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 1996
+    },
+    {
+      "title": "Local data for risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEAVY_RAINFALL/01_Extreme_precipitation/Extreme_precipitation_criticalthresholds.html",
+      "file": "HEAVY RAINFALL/Extreme precipitation/Local data for risk assessment.md",
+      "images": 2,
+      "tables": 5,
+      "codeBlocks": 0,
+      "articleTextLength": 20010
+    },
+    {
+      "title": "Hazard assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEAVY_RAINFALL/01_Extreme_precipitation/EXTREME_PRECIPITATION_Hazard_Assessment.html",
+      "file": "HEAVY RAINFALL/Extreme precipitation/Hazard assessment.md",
+      "images": 3,
+      "tables": 1,
+      "codeBlocks": 53,
+      "articleTextLength": 59093
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEAVY_RAINFALL/01_Extreme_precipitation/EXTREME_PRECIPITATION_Risk_Assessment.html",
+      "file": "HEAVY RAINFALL/Extreme precipitation/Risk assessment.md",
+      "images": 3,
+      "tables": 1,
+      "codeBlocks": 20,
+      "articleTextLength": 38549
+    },
+    {
+      "title": "Risk assessment examples",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEAVY_RAINFALL/01_Extreme_precipitation/EXTREME_PRECIPITATION_Risk_Assessment_examples.html",
+      "file": "HEAVY RAINFALL/Extreme precipitation/Risk assessment examples.md",
+      "images": 11,
+      "tables": 2,
+      "codeBlocks": 30,
+      "articleTextLength": 81920
+    },
+    {
+      "title": "Applications from regions",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEAVY_RAINFALL/01_Extreme_precipitation/Extreme_precipitation_Pathways.html",
+      "file": "HEAVY RAINFALL/Extreme precipitation/Applications from regions.md",
+      "images": 11,
+      "tables": 3,
+      "codeBlocks": 0,
+      "articleTextLength": 20306
+    },
+    {
+      "title": "HEATWAVES",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/heatwaves.html",
+      "file": "HEATWAVES/index.md",
+      "images": 2,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 1686
+    },
+    {
+      "title": "Urban heatwaves",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEATWAVES/01_Urban_heatwaves/heatwave_intro.html",
+      "file": "HEATWAVES/Urban heatwaves/index.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 1830
+    },
+    {
+      "title": "Heatwave workflow methodology",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEATWAVES/01_Urban_heatwaves/heatwave_risk_description.html",
+      "file": "HEATWAVES/Urban heatwaves/Heatwave workflow methodology.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 9744
+    },
+    {
+      "title": "Hazard assessment (EuroHEAT)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEATWAVES/01_Urban_heatwaves/heatwave_hazard_assessment_euroheat.html",
+      "file": "HEATWAVES/Urban heatwaves/Hazard assessment (EuroHEAT).md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 24,
+      "articleTextLength": 25714
+    },
+    {
+      "title": "Hazard assessment (Xclim)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEATWAVES/01_Urban_heatwaves/heatwave_hazard_assessment_xclim.html",
+      "file": "HEATWAVES/Urban heatwaves/Hazard assessment (Xclim).md",
+      "images": 3,
+      "tables": 0,
+      "codeBlocks": 39,
+      "articleTextLength": 36501
+    },
+    {
+      "title": "Risk assessment (satellite-derived data)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEATWAVES/01_Urban_heatwaves/heatwave_risk_assessment.html",
+      "file": "HEATWAVES/Urban heatwaves/Risk assessment (satellite-derived data).md",
+      "images": 6,
+      "tables": 0,
+      "codeBlocks": 31,
+      "articleTextLength": 37596
+    },
+    {
+      "title": "Risk assessment (climate projections)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/HEATWAVES/01_Urban_heatwaves/heatwave_risk_projected_change_Catalunya_example.html",
+      "file": "HEATWAVES/Urban heatwaves/Risk assessment (climate projections).md",
+      "images": 7,
+      "tables": 0,
+      "codeBlocks": 24,
+      "articleTextLength": 35994
+    },
+    {
+      "title": "DROUGHTS",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/droughts.html",
+      "file": "DROUGHTS/index.md",
+      "images": 3,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 2831
+    },
+    {
+      "title": "Relative drought",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/01_relative_drought/Risk_workflow_description_RELATIVE_DROUGHT.html",
+      "file": "DROUGHTS/Relative drought/index.md",
+      "images": 4,
+      "tables": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 17837
+    },
+    {
+      "title": "Hazard assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/01_relative_drought/Hazard_assessment_RELATIVE_DROUGHT.html",
+      "file": "DROUGHTS/Relative drought/Hazard assessment.md",
+      "images": 1,
+      "tables": 1,
+      "codeBlocks": 9,
+      "articleTextLength": 14245
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/01_relative_drought/Risk_assessment_RELATIVE_DROUGHT.html",
+      "file": "DROUGHTS/Relative drought/Risk assessment.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 24,
+      "articleTextLength": 27801
+    },
+    {
+      "title": "Risk visualization",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/01_relative_drought/Risk_visualization_RELATIVE_DROUGHT.html",
+      "file": "DROUGHTS/Relative drought/Risk visualization.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 21,
+      "articleTextLength": 15166
+    },
+    {
+      "title": "Agricultural drought",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/02_agriculture_drought/AGRICULTURE_Risk_workflow_description.html",
+      "file": "DROUGHTS/Agricultural drought/index.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 6372
+    },
+    {
+      "title": "Hazard assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/02_agriculture_drought/AGRICULTURE_DROUGHT_Hazard.html",
+      "file": "DROUGHTS/Agricultural drought/Hazard assessment.md",
+      "images": 5,
+      "tables": 11,
+      "codeBlocks": 41,
+      "articleTextLength": 65052
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/02_agriculture_drought/AGRICULTURE_DROUGHT_Risk_Assessment.html",
+      "file": "DROUGHTS/Agricultural drought/Risk assessment.md",
+      "images": 4,
+      "tables": 0,
+      "codeBlocks": 22,
+      "articleTextLength": 22160
+    },
+    {
+      "title": "Risk assessment (non-staple)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/02_agriculture_drought/AGRICULTURE_DROUGHT_Risk_Assessment_non-staple.html",
+      "file": "DROUGHTS/Agricultural drought/Risk assessment (non-staple).md",
+      "images": 3,
+      "tables": 1,
+      "codeBlocks": 25,
+      "articleTextLength": 23157
+    },
+    {
+      "title": "Crop table",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/DROUGHTS/02_agriculture_drought/crop_table.html",
+      "file": "DROUGHTS/Agricultural drought/Crop table.md",
+      "images": 0,
+      "tables": 1,
+      "codeBlocks": 1,
+      "articleTextLength": 5621
+    },
+    {
+      "title": "FIRE",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/fire.html",
+      "file": "FIRE/index.md",
+      "images": 4,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 2838
+    },
+    {
+      "title": "Wildfire (ML approach)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/01_wildfire_ML/Risk_workflow_description_FIRE_ML.html",
+      "file": "FIRE/Wildfire (ML approach)/index.md",
+      "images": 0,
+      "tables": 1,
+      "codeBlocks": 0,
+      "articleTextLength": 6633
+    },
+    {
+      "title": "Hazard assessment (ECLIPS)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/01_wildfire_ML/Hazard_assessment_FIRE_ML.html",
+      "file": "FIRE/Wildfire (ML approach)/Hazard assessment (ECLIPS).md",
+      "images": 10,
+      "tables": 2,
+      "codeBlocks": 71,
+      "articleTextLength": 53156
+    },
+    {
+      "title": "Hazard assessment (CHELSA)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/01_wildfire_ML/Hazard_assessment_FIRE_ML_CHELSA.html",
+      "file": "FIRE/Wildfire (ML approach)/Hazard assessment (CHELSA).md",
+      "images": 12,
+      "tables": 1,
+      "codeBlocks": 87,
+      "articleTextLength": 54681
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/01_wildfire_ML/Risk_assessment_FIRE_ML.html",
+      "file": "FIRE/Wildfire (ML approach)/Risk assessment.md",
+      "images": 12,
+      "tables": 0,
+      "codeBlocks": 39,
+      "articleTextLength": 34828
+    },
+    {
+      "title": "Change assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/01_wildfire_ML/Change_assessment_FIRE_ML.html",
+      "file": "FIRE/Wildfire (ML approach)/Change assessment.md",
+      "images": 6,
+      "tables": 0,
+      "codeBlocks": 20,
+      "articleTextLength": 9351
+    },
+    {
+      "title": "Data processing functions",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/src/FIRE/01_wildfire_ML/shared_funcs.html",
+      "file": "FIRE/Wildfire (ML approach)/Data processing functions.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 1,
+      "articleTextLength": 21503
+    },
+    {
+      "title": "Wildfire (FWI)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/02_wildfire_FWI/FWI_Risk_Description.html",
+      "file": "FIRE/Wildfire (FWI)/index.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 5041
+    },
+    {
+      "title": "Hazard Assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/02_wildfire_FWI/FWI_Hazard_Assessment.html",
+      "file": "FIRE/Wildfire (FWI)/Hazard Assessment.md",
+      "images": 3,
+      "tables": 10,
+      "codeBlocks": 34,
+      "articleTextLength": 38476
+    },
+    {
+      "title": "Risk Assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/02_wildfire_FWI/FWI_Risk_Assessment.html",
+      "file": "FIRE/Wildfire (FWI)/Risk Assessment.md",
+      "images": 9,
+      "tables": 17,
+      "codeBlocks": 54,
+      "articleTextLength": 57974
+    },
+    {
+      "title": "FWI response model",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/03_response_model_FWI/workflow_description.html",
+      "file": "FIRE/FWI response model/index.md",
+      "images": 2,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 7647
+    },
+    {
+      "title": "Hazard assessment: historical climate",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/03_response_model_FWI/hazard_assessment_historical.html",
+      "file": "FIRE/FWI response model/Hazard assessment- historical climate.md",
+      "images": 4,
+      "tables": 9,
+      "codeBlocks": 41,
+      "articleTextLength": 28248
+    },
+    {
+      "title": "Hazard assessment: response surface methodology",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/03_response_model_FWI/hazard_assessment_response.html",
+      "file": "FIRE/FWI response model/Hazard assessment- response surface methodology.md",
+      "images": 4,
+      "tables": 2,
+      "codeBlocks": 42,
+      "articleTextLength": 22160
+    },
+    {
+      "title": "Hazard assessment: climate projections",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/03_response_model_FWI/hazard_assessment_projections.html",
+      "file": "FIRE/FWI response model/Hazard assessment- climate projections.md",
+      "images": 6,
+      "tables": 0,
+      "codeBlocks": 35,
+      "articleTextLength": 22636
+    },
+    {
+      "title": "Risk assessment: affected population",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FIRE/03_response_model_FWI/risk_assessment_population.html",
+      "file": "FIRE/FWI response model/Risk assessment- affected population.md",
+      "images": 3,
+      "tables": 0,
+      "codeBlocks": 33,
+      "articleTextLength": 16381
+    },
+    {
+      "title": "SNOW",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/snow.html",
+      "file": "SNOW/index.md",
+      "images": 2,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 2649
+    },
+    {
+      "title": "Heavy snowfall & blizzards",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/SNOW/01_Heavy_snowfall_and_blizzards/Risk_workflow_description_SNOW_BLIZZARDS.html",
+      "file": "SNOW/Heavy snowfall & blizzards/index.md",
+      "images": 3,
+      "tables": 0,
+      "codeBlocks": 1,
+      "articleTextLength": 6487
+    },
+    {
+      "title": "Hazard assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/SNOW/01_Heavy_snowfall_and_blizzards/Hazard_assessment_SNOW_BLIZZARDS.html",
+      "file": "SNOW/Heavy snowfall & blizzards/Hazard assessment.md",
+      "images": 6,
+      "tables": 0,
+      "codeBlocks": 43,
+      "articleTextLength": 26131
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/SNOW/01_Heavy_snowfall_and_blizzards/Risk_assessment_SNOW_BLIZZARDS.html",
+      "file": "SNOW/Heavy snowfall & blizzards/Risk assessment.md",
+      "images": 4,
+      "tables": 0,
+      "codeBlocks": 37,
+      "articleTextLength": 24637
+    },
+    {
+      "title": "WIND",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/storms.html",
+      "file": "WIND/index.md",
+      "images": 2,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 1159
+    },
+    {
+      "title": "Windstorm",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/STORMS/01_windstorm/Risk_workflow_description_STORMS.html",
+      "file": "WIND/Windstorm/index.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 7076
+    },
+    {
+      "title": "Hazard assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/STORMS/01_windstorm/Hazard_assessment_STORMS.html",
+      "file": "WIND/Windstorm/Hazard assessment.md",
+      "images": 3,
+      "tables": 0,
+      "codeBlocks": 22,
+      "articleTextLength": 14616
+    },
+    {
+      "title": "Risk assessment",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/STORMS/01_windstorm/Risk_assessment_STORMS.html",
+      "file": "WIND/Windstorm/Risk assessment.md",
+      "images": 9,
+      "tables": 3,
+      "codeBlocks": 34,
+      "articleTextLength": 28420
+    },
+    {
+      "title": "Windstorm selection helper",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/STORMS/01_windstorm/Selection_helper_STORMS.html",
+      "file": "WIND/Windstorm/Windstorm selection helper.md",
+      "images": 1,
+      "tables": 2,
+      "codeBlocks": 15,
+      "articleTextLength": 8888
+    },
+    {
+      "title": "MULTI",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/multi.html",
+      "file": "MULTI/index.md",
+      "images": 3,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 426
+    },
+    {
+      "title": "Heatwave and precipitation risk assessment for infrastructure (airports)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/workflow_description.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/index.md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 3423
+    },
+    {
+      "title": "Hazard assessment: Prepare climate datasets (UERRA)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/Hazard_prepare_climate_data_UERRA.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/Hazard assessment- Prepare climate datasets (UERRA).md",
+      "images": 1,
+      "tables": 0,
+      "codeBlocks": 10,
+      "articleTextLength": 7132
+    },
+    {
+      "title": "Hazard assessment: Prepare climate datasets (EURO-CORDEX)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/Hazard_prepare_climate_data_CORDEX.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/Hazard assessment- Prepare climate datasets (EURO-CORDEX).md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 14,
+      "articleTextLength": 11152
+    },
+    {
+      "title": "Hazard assessment: Compute climate indicators",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/Hazard_indicators_compute.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/Hazard assessment- Compute climate indicators.md",
+      "images": 0,
+      "tables": 0,
+      "codeBlocks": 36,
+      "articleTextLength": 27656
+    },
+    {
+      "title": "Hazard assessment: Visualise climate indicators",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/Hazard_indicators_plot.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/Hazard assessment- Visualise climate indicators.md",
+      "images": 4,
+      "tables": 0,
+      "codeBlocks": 18,
+      "articleTextLength": 8046
+    },
+    {
+      "title": "Hazard assessment: Visualise climate indicators (change in projection)",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/Hazard_indicators_plot_change.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/Hazard assessment- Visualise climate indicators (change in projection).md",
+      "images": 4,
+      "tables": 0,
+      "codeBlocks": 13,
+      "articleTextLength": 7082
+    },
+    {
+      "title": "Risk assessment for airport infrastructure",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/MULTI/01_Infrastructure_heat_precipitation/Risk_assessment_airports.html",
+      "file": "MULTI/Heatwave and precipitation risk assessment for infrastructure (airports)/Risk assessment for airport infrastructure.md",
+      "images": 7,
+      "tables": 12,
+      "codeBlocks": 27,
+      "articleTextLength": 29608
+    }
+  ],
+  "skipped": [
+    {
+      "title": "River floods workflow methodology",
+      "url": "https://handbook.climaax.eu/notebooks/workflows/FLOODS/02_River_flooding/Risk_workflow_description_FLOOD_RIVER.html",
+      "file": "RIVER & COASTAL FLOODS/River floods (flood maps)/River floods workflow methodology.md"
+    }
+  ],
+  "failed": [],
+  "finishedAt": "2026-11-18T12:08:58.190Z"
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "order": 1,
+    "phase": "A JUST CLIMATE TRANSITION",
+    "section": "Overview",
+    "buttonId": "tab-1",
+    "panelId": "tabPanel-1",
+    "targetId": null,
+    "key": "A JUST CLIMATE TRANSITION/Overview",
+    "file": "01 - A JUST CLIMATE TRANSITION/index.md"
+  },
+  {
+    "order": 2,
+    "phase": "ENABLING CONDITIONS",
+    "section": "Overview",
+    "buttonId": "tab-2",
+    "panelId": "tabPanel-2",
+    "targetId": null,
+    "key": "ENABLING CONDITIONS/Overview",
+    "file": "02 - ENABLING CONDITIONS/index.md"
+  },
+  {
+    "order": 2,
+    "phase": "ENABLING CONDITIONS",
+    "section": "About",
+    "buttonId": "tab-2",
+    "panelId": "tabPanel-2",
+    "targetId": "tab16",
+    "key": "ENABLING CONDITIONS/About",
+    "file": "02 - ENABLING CONDITIONS/About.md"
+  },
+  {
+    "order": 2,
+    "phase": "ENABLING CONDITIONS",
+    "section": "How",
+    "buttonId": "tab-2",
+    "panelId": "tabPanel-2",
+    "targetId": "tab2",
+    "key": "ENABLING CONDITIONS/How",
+    "file": "02 - ENABLING CONDITIONS/How.md"
+  },
+  {
+    "order": 2,
+    "phase": "ENABLING CONDITIONS",
+    "section": "Tools",
+    "buttonId": "tab-2",
+    "panelId": "tabPanel-2",
+    "targetId": "tab3",
+    "key": "ENABLING CONDITIONS/Tools",
+    "file": "02 - ENABLING CONDITIONS/Tools.md"
+  },
+  {
+    "order": 3,
+    "phase": "PREPARE THE GROUND",
+    "section": "Overview",
+    "buttonId": "tab-3",
+    "panelId": "tabPanel-3",
+    "targetId": null,
+    "key": "PREPARE THE GROUND/Overview",
+    "file": "03 - PREPARE THE GROUND/index.md"
+  },
+  {
+    "order": 3,
+    "phase": "PREPARE THE GROUND",
+    "section": "About",
+    "buttonId": "tab-3",
+    "panelId": "tabPanel-3",
+    "targetId": "tab17",
+    "key": "PREPARE THE GROUND/About",
+    "file": "03 - PREPARE THE GROUND/About.md"
+  },
+  {
+    "order": 3,
+    "phase": "PREPARE THE GROUND",
+    "section": "How",
+    "buttonId": "tab-3",
+    "panelId": "tabPanel-3",
+    "targetId": "tab5",
+    "key": "PREPARE THE GROUND/How",
+    "file": "03 - PREPARE THE GROUND/How.md"
+  },
+  {
+    "order": 3,
+    "phase": "PREPARE THE GROUND",
+    "section": "Tools",
+    "buttonId": "tab-3",
+    "panelId": "tabPanel-3",
+    "targetId": "tab6",
+    "key": "PREPARE THE GROUND/Tools",
+    "file": "03 - PREPARE THE GROUND/Tools.md"
+  },
+  {
+    "order": 4,
+    "phase": "BUILD A SHARED VISION",
+    "section": "Overview",
+    "buttonId": "tab-4",
+    "panelId": "tabPanel-4",
+    "targetId": null,
+    "key": "BUILD A SHARED VISION/Overview",
+    "file": "04 - BUILD A SHARED VISION/index.md"
+  },
+  {
+    "order": 4,
+    "phase": "BUILD A SHARED VISION",
+    "section": "About",
+    "buttonId": "tab-4",
+    "panelId": "tabPanel-4",
+    "targetId": "tab18",
+    "key": "BUILD A SHARED VISION/About",
+    "file": "04 - BUILD A SHARED VISION/About.md"
+  },
+  {
+    "order": 4,
+    "phase": "BUILD A SHARED VISION",
+    "section": "How",
+    "buttonId": "tab-4",
+    "panelId": "tabPanel-4",
+    "targetId": "tab8",
+    "key": "BUILD A SHARED VISION/How",
+    "file": "04 - BUILD A SHARED VISION/How.md"
+  },
+  {
+    "order": 4,
+    "phase": "BUILD A SHARED VISION",
+    "section": "Tools",
+    "buttonId": "tab-4",
+    "panelId": "tabPanel-4",
+    "targetId": "tab9",
+    "key": "BUILD A SHARED VISION/Tools",
+    "file": "04 - BUILD A SHARED VISION/Tools.md"
+  },
+  {
+    "order": 5,
+    "phase": "DESIGN PATHWAYS",
+    "section": "Overview",
+    "buttonId": "tab-5",
+    "panelId": "tabPanel-5",
+    "targetId": null,
+    "key": "DESIGN PATHWAYS/Overview",
+    "file": "05 - DESIGN PATHWAYS/index.md"
+  },
+  {
+    "order": 5,
+    "phase": "DESIGN PATHWAYS",
+    "section": "About",
+    "buttonId": "tab-5",
+    "panelId": "tabPanel-5",
+    "targetId": "tab19",
+    "key": "DESIGN PATHWAYS/About",
+    "file": "05 - DESIGN PATHWAYS/About.md"
+  },
+  {
+    "order": 5,
+    "phase": "DESIGN PATHWAYS",
+    "section": "How",
+    "buttonId": "tab-5",
+    "panelId": "tabPanel-5",
+    "targetId": "tab11",
+    "key": "DESIGN PATHWAYS/How",
+    "file": "05 - DESIGN PATHWAYS/How.md"
+  },
+  {
+    "order": 5,
+    "phase": "DESIGN PATHWAYS",
+    "section": "Tools",
+    "buttonId": "tab-5",
+    "panelId": "tabPanel-5",
+    "targetId": "tab12",
+    "key": "DESIGN PATHWAYS/Tools",
+    "file": "05 - DESIGN PATHWAYS/Tools.md"
+  },
+  {
+    "order": 6,
+    "phase": "PLANS & STATEGIES",
+    "section": "Overview",
+    "buttonId": "tab-6",
+    "panelId": "tabPanel-6",
+    "targetId": null,
+    "key": "PLANS & STATEGIES/Overview",
+    "file": "06 - PLANS & STATEGIES/index.md"
+  },
+  {
+    "order": 6,
+    "phase": "PLANS & STATEGIES",
+    "section": "About",
+    "buttonId": "tab-6",
+    "panelId": "tabPanel-6",
+    "targetId": "tab20",
+    "key": "PLANS & STATEGIES/About",
+    "file": "06 - PLANS & STATEGIES/About.md"
+  },
+  {
+    "order": 6,
+    "phase": "PLANS & STATEGIES",
+    "section": "How",
+    "buttonId": "tab-6",
+    "panelId": "tabPanel-6",
+    "targetId": "tab14",
+    "key": "PLANS & STATEGIES/How",
+    "file": "06 - PLANS & STATEGIES/How.md"
+  },
+  {
+    "order": 6,
+    "phase": "PLANS & STATEGIES",
+    "section": "Tools",
+    "buttonId": "tab-6",
+    "panelId": "tabPanel-6",
+    "targetId": "tab15",
+    "key": "PLANS & STATEGIES/Tools",
+    "file": "06 - PLANS & STATEGIES/Tools.md"
+  }
+]

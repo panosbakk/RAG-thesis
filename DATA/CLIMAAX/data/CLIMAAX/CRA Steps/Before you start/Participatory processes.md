@@ -1,0 +1,130 @@
+---
+source: "CLIMAAX Handbook"
+collection: "CRA Steps"
+section: "Before you start"
+subsection: "Participatory processes"
+hierarchy: ["Before you start","Participatory processes"]
+level: 2
+title: "Participatory processes"
+url: "https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html"
+scraped_at: "2026-11-18T12:50:43.346Z"
+code_included: true
+---
+
+# Participatory processes
+
+Participatory processes are fundamental for the assessment of climate risk and are thus located at the very heart of the CLIMAAX Framework. They allow for inclusion of multiple bottom-up aspects that are relevant to undertake a comprehensive CRA and ensure that diverse knowledge systems and interests are recognized and reflected — especially those of groups most affected by climate change — thus making assessment outcomes more legitimate and actionable. Integrating principles of social justice, equity, and inclusivity throughout a CRA also strengthens the foundation for risk management and adaptation planning. An inclusive and participatory **co-creation** approach, where all knowledge holders have the possibility to engage with their contributions fully respected ([Van Aalst, Cannon and Burton, 2008](https://doi.org/10.1016/j.gloenvcha.2007.06.002)) is therefore strongly recommended. This process therefore ranges from involving stakeholders across all CRA stages, to system scoping, to designing actionable solutions. In summary, participation and stakeholder engagement can:
+
+-   Improve the quality and fairness of assessments and decisions by recognizing and incorporating a rich knowledge about territorial dynamics, culture, constraints, contingencies as well as the social context — thus reflecting a wide range of perspectives.
+    
+-   Increase the legitimacy and acceptance of the CRA process and decision-making outcomes by reflecting the best and most comprehensive available knowledge.
+    
+-   Build or increase understanding, knowledge, and capacities in the actors involved.
+    
+
+In this process, proper recognition of the diversity of interests, knowledge, values, identities, and vulnerabilities of affected social groups and communities is essential. Failure to acknowledge this diversity can undermine the depth and quality of CRA and hinder efforts to achieve just resilience, potentially shifting benefits and reducing the burdens unfairly, to the detriment of the most vulnerable.
+
+[![../../\_images/community\_exchange.jpg](https://handbook.climaax.eu/_images/community_exchange.jpg)](https://handbook.climaax.eu/_images/community_exchange.jpg)
+
+Fig. 5 Illustration created by Scriberia with The Turing Way community. CC-BY 4.0. [10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807)
+
+## Ensuring Justice, Equity and Inclusivity through Participatory Processes
+
+In the context of CRA, not all stakeholders have equal visibility, access to participatory spaces, or the ability to meaningfully contribute. Certain groups may face implicit and explicit barriers that hinder their ability to participate, ultimately influencing the outcomes of risk assessments and adaptation ([Bulkeley et al., 2014](https://doi.org/10.1016/j.gloenvcha.2014.01.009)). Factors such as **gender, ethnicity, age, educational background, income, geographical location, and belonging to marginalized or minority groups** can influence an individual or community’s capacity to engage. Inclusive participatory processes need to consider the use of reduced language, existing digital and climate literacy barriers, access to and availability of information, safe and accessible spaces for engagement as well as working with trusted community organizations and civil society networks to reach underrepresented groups.
+
+Levels of exposure and vulnerability vary widely depending on location, economic, and social conditions. Communities with histories of disadvantage or marginalization are often more exposed and less able to cope with climate impacts, which can affect multiple dimensions of health and well-being. For instance, socio-economic status influences the risk of heat-related illnesses and deaths while financial constraints make it challenging for low-income groups to prepare for and recover from extreme weather events ([ETC/CCA, 2018](https://doi.org/10.25424/CMCC/SOCVUL_EUROPCITIES); [European Environment Agency, 2018](https://www.eea.europa.eu/en/analysis/publications/unequal-exposure-and-unequal-impacts)). Low-income residents, immigrants, or elderly populations often face disproportionate exposure and are more vulnerable to climate hazards such as floods and heatwaves due to factors like housing affordability, limited mobility, extent of social network, or poverty (European Environment Agency, [2022a](https://www.eea.europa.eu/publications/just-resilience-leaving-no-one-behind/towards-just-resilience-leaving-no); [2022b](https://www.eea.europa.eu/en/analysis/publications/who-benefits-from-nature-in-cities-social-inequalities-in-access-to-urban-green-and-blue-spaces-across-europe)).
+
+Failing to include these groups during CRA can perpetuate cycles of marginalization and injustice or create new inequalities and vulnerabilities. Overlooking their specific needs and risks can undermine the feasibility and effectiveness of adaptation options that rely on public support, users’ adoption, and stakeholder buy-in. Failing to get these communities on board can also manifest as misrecognition or disrespect potentially leading to procedural injustices — with perspectives and experiences dismissed or undervalued — and in turn to distributional injustices, leaving certain groups disproportionately bearing climate impacts without receiving commensurate benefits or support from adaptation ([Ciullo et al., 2020](https://doi.org/10.1111/risa.13527)). Therefore, in CRA, ensuring procedural justice means that all relevant stakeholders — not just the most powerful or well-resourced — are able to access and understand the necessary information and contribute to adaptation.
+
+## Engagement opportunities across the CRA steps
+
+Stakeholder and citizen engagement can be facilitated through various approaches depending on available resources, capacities, and institutional preferences. Authorities are encouraged to engage stakeholders and citizens throughout the full CRA cycle. A co-creation approach, which invites stakeholders to participate across all stages — from defining the problem to designing solutions — represents the most comprehensive form of engagement. Engagement can be _continuous_ and _iterative_ (e.g., establishing [climate assemblies](https://www.knoca.eu/guidances-documents/preparing-for-a-climate-assembly) with direct mandates or creating communities of practice to provide input at each of the CRA steps) or _event-based_ (e.g., through workshops, focus group discussions or World Cafè sessions tailored to the objectives of each CRA step). [Table 1](https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html#participatory-processes-engagement-table) below summarises a set of suggested actions and suitable engagement approaches for each step of the CRA process, along with references to supporting tools and guidance detailed in the [Practical resources](https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html#participatory-processes-resources) section including those provided by CLIMAAX Community of Practice.
+
+Table 1 Engagement opportunities across the CRA steps
+
+<table class="table" id="participatory-processes-engagement-table"><thead><tr class="row-odd"><th class="head"><p>CRA Step</p></th><th class="head"><p>Purpose of Engagement</p></th><th class="head"><p>Suggested Methods and Approaches</p></th><th class="head"><p>Supporting tools and Guidance</p></th></tr></thead><tbody><tr class="row-even"><td><p>Scoping</p></td><td><p>Co-define the purpose, scope, and boundaries of the CRA with stakeholders; identify relevant stakeholders and priority groups and their interests and needs.</p></td><td><p>Stakeholder mapping and analysis; introductory workshops; initial community meetings.</p></td><td><span><span><p><a class="reference external" href="https://climate-adapt.eea.europa.eu/en/metadata/publications/resin-actor-analysis-for-urban-climate-adaptation-methods-and-tools-in-support-of-stakeholder-analysis-and-involvement">RESIN methodology</a></p></span>;<span><p><a class="reference external" href="https://p2r.toolbox.urban.tecnalia.dev/">P2R Toolbox (Preparing the Ground phase)</a></p></span>;<span><p><a class="reference external" href="https://climate-adapt.eea.europa.eu/en/mission/solutions/citizen-engagement-manual">DIY Manual (MIP4Adapt)</a></p></span></span></td></tr><tr class="row-odd"><td><p>Risk Exploration</p></td><td><p>Co-identify climate risks, vulnerabilities, and opportunities; bring in local knowledge and perceptions.</p></td><td><p>Focus group discussions and World Café sessions (that can be effective across different phases) to stimulate cross-sector dialogue, or focus group discussions with homogeneous actors (e.g. farmers, youth) to explore specific risks and their significance for specific groups.</p></td><td><span><span><p><a class="reference external" href="https://climate-adapt.eea.europa.eu/en/mission/solutions/citizen-engagement-manual">DIY Manual</a></p></span>;<span><p><a class="reference external" href="https://adaptationagora.eu/outputs/">AGORA project focus group protocols</a></p></span></span></td></tr><tr class="row-even"><td><p>Risk Analysis</p></td><td><p>Complement quantitative analysis with local data and context; validate and interpret results.</p></td><td><p>Participatory GIS mapping for community-driven data collection to further understand exposure and identify most vulnerable groups; <em>Climate risk storylines</em> or <em>Climate stories</em> for communicating risk outputs in accessible and actionable ways.</p></td><td><span><span><p><a class="reference external" href="https://weadapt.org/knowledge-base/sei-urban-toolbox-for-liveable-cities/participatory-geographic-information-systems-pgis/">Participatory GIS mapping</a></p></span>;<span><p><a class="reference external" href="https://questproject.eu/download/presentation-toolkit-for-science-communicators-and-trainers-pdf/?wpdmdl=17551&amp;amp;refresh=67e51dd1a3a2e1743068625">Toolkit for science communicators and trainers</a></p></span>;<span><p><a class="reference external" href="https://dashboard.myriadproject.eu/storylines-repository/">Climate risk storylines</a></p></span>;<span><p><a class="reference external" href="https://reachout-cities.eu/how-to-build-a-climate-story-a-practical-guide/">Climate stories</a></p></span></span></td></tr><tr class="row-odd"><td><p>Key Risk Assessment</p></td><td><p>Prioritise risks and evaluate urgency, severity, and capacity to respond.</p></td><td><p>Deliberative workshops using the risk evaluation protocol and dashboard to support collective appraisal, understanding the social significance of risks, their prioritization and capacity of regions to respond.</p></td><td><span><span><p><a class="reference internal" href="https://handbook.climaax.eu/CRA_steps/key_risks/key_risks_assessment.html"><span class="doc std std-doc">CLIMAAX key risk assessment dashboard</span></a></p></span>;<span><p><a class="reference download internal" download="" href="https://handbook.climaax.eu/_downloads/84739fdde14e02d84e111852f1d53fa4/key_risks_protocol_easy.pdf"><span class="xref download myst">Risk evaluation protocol</span></a></p></span></span></td></tr><tr class="row-even"><td><p>Monitoring and Evaluation</p></td><td><p>Review progress, evolving risks and adapt measures; sustain stakeholder engagement over time.</p></td><td><p>Communities of practice; citizen panels</p></td><td><span><span><p><a class="reference external" href="https://climate-adapt.eea.europa.eu/en/mission/solutions/citizen-engagement-manual">DIY Manual</a></p></span>;<span><p><a class="reference external" href="https://futurium.ec.europa.eu/en/eu-mission-adaptation-community/events/stakeholder-and-citizen-engagement-training-programme-events-organised-mip4adapt">MIP4Adapt Training Programme</a></p></span></span></td></tr></tbody></table>
+
+## Practical resources in detail
+
+### DIY Manual for Stakeholder and Citizen Engagement
+
+The [DIY Manual for Stakeholder and Citizen Engagement by MIP4Adapt](https://climate-adapt.eea.europa.eu/en/mission/solutions/citizen-engagement-manual) is the main reference point for participatory methods and tools. It draws on the Regional Adaptation Support tool (RAST) and brings together a wide range of practical guidance to support regional and local authorities design and carry out stakeholder and citizen engagement across all stages of the adaptation cycle. Rather than duplicating existing materials, the Handbook refers users to the manual, which consolidates step-by-step instructions and examples for approaches such as climate assemblies, communities of practice, focus groups, World Café sessions - including the majority of approaches presented in [Table 1](https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html#participatory-processes-engagement-table).
+
+The manual is suitable for both experienced and beginner regions, offering guidance, practical steps, and tips. It is available in English and 23 EU languages and complemented by thematic flyers and related tools, which can be used throughout the CRA as well as adaptation planning cycle — especially for:
+
+-   Establishing the core foundation of participation.
+    
+-   Designing stakeholder mapping and analysis exercises.
+    
+-   Planning climate change communication strategies.
+    
+-   Selecting suitable engagement approaches for each CRA step.
+    
+-   Creative engagement.
+    
+-   Engagement with the private sector.
+    
+-   Supporting vulnerable groups.
+    
+
+### CLIMAAX CoP activities and resources
+
+To support regions in citizen and stakeholder engagement, two thematic webinars brought together EU-funded projects, regional practitioners, and engagement and communication experts to share concrete approaches, lessons, and open-access resources on stakeholder engagement and risk communication. Moreover, a third webinar was organized to guide participants with the implementation of the key risk assessment step of the CLIMAAX framework aimed at the social evaluation and prioritization of risks in participatory settings.
+
+1\. Citizen and Stakeholder Engagement in Climate Adaptation
+
+[This webinar](https://www.climaax.eu/events/community-of-practice-citizen-stakeholder-engagement-in-climate-adaptation/) explored strategies, tools, and real-world experiences for engaging diverse stakeholders and citizens in CRA and adaptation.
+
+[YouTube video player](https://www.youtube-nocookie.com/embed/D4JCI-gJsfM?si=Q0Id_HowCZgjb0dM)
+
+-   It presented the EU Mission on Adaptation framework for engagement, highlighting a suite of practical resources and support offers available to regional and local authorities and examples from Mission regions, such as: workshops in Gran Canaria (Spain) to validate and prioritise adaptation measures; the design of a Community of Practice in Valongo (Portugal) for the municipal adaptation plan, and a Citizen Assembly on extreme heat in Vila Franca de Xira (Portugal).
+    
+-   It featured practitioner case studies from EU projects, including the AGORA project’s co-creation processes in the cities of Dresden and Malmö using workshops and focus group protocols (see [guidelines](https://adaptationagora.eu/outputs/)) tailored to different community profiles to enable nuanced discussion of climate risks and priorities, and the TRANSCEND project’s Scenathon approach in Emilia-Romagna region (Italy) to integrate complex scientific models into water management deliberation and decision-making.
+    
+-   Presented lessons learned from EU-funded projects and a [policy brief on stakeholder engagement in climate adaptation and resilience](https://transformar.eu/storage/2024/11/Policy-brief_stakeholder-engagement-in-climate-adaptation-and-resilience_a4.pdf) including real-life examples of successful stakeholder engagement, tools and recommendations for involving communities, NGOs, and businesses.
+    
+
+2\. Effective Communication of Risk in Climate Adaptation
+
+[This session](https://www.climaax.eu/events/community-of-practice-effective-communication-of-risk-in-climate-adaptation/) focused on translating complex climate risk data into actionable knowledge for informing decision-making and raising public awareness.
+
+[YouTube video player](https://www.youtube-nocookie.com/embed/36K9tSALaIw?si=JYBA4B1B0J05Ee5b)
+
+-   It introduced key principles and strategies for science communication, with tips for tailoring messages to different audiences and contexts supported by the [Toolkit for Science Communicators and Trainers](https://questproject.eu/download/presentation-toolkit-for-science-communicators-and-trainers-pdf/?wpdmdl=17551&amp;refresh=67e51dd1a3a2e1743068625) from the QUEST project.
+    
+-   Case studies included in the Myriad-EU and REACHOUT project showcased practical examples and good practices for climate risk communication including: climate storylines for unpacking the complexities of multi-risk events and inform deliberation and decision-making (see also [an example of a storyline on the North Sea 1983 flood](https://storymaps.arcgis.com/stories/7e043c0fea4c4dc2adc66cb5dca4ee2d)), and Milan’s experience with climate stories and risk maps for communicating risk and raise public awareness on risks and adaptation options (cf. also [the REACHOUT Climate Stories](https://reachout-cities.eu/climate-stories/))
+    
+
+3\. Advancing Risk Analysis through Key Risk Assessment
+
+[This webinar](https://www.climaax.eu/events/community-of-practice-advancing-risk-analysis-through-key-risk-assessment/) explored the operationalisation and practical use of the Key Risk Assessment (KRA) approach within the CLIMAAX Framework.
+
+[YouTube video player](https://www.youtube-nocookie.com/embed/zePNpGAY_OM?si=WumqwsI7r9cpcJOY)
+
+-   The session introduced the [Risk Evaluation Dashboard](https://handbook.climaax.eu/CRA_steps/key_risks/key_risks_assessment.html) — a tool to support the social evaluation and prioritisation of risks based on severity, urgency, and adaptive capacity.
+    
+-   Participants were guided through its logic and application (see [risk evaluation protocol](https://handbook.climaax.eu/_downloads/84739fdde14e02d84e111852f1d53fa4/key_risks_protocol_easy.pdf)) and tested the dashboard in an interactive breakout exercise with a test case.
+    
+-   Practical insights were also shared from its application to coastal flood risk in Riga (Latvia), showing how KRA results can complement quantitative risk analysis by capturing local perspectives on urgency and adaptive capacity.
+    
+
+### Additional support from MIP4Adapt
+
+In addition to the DIY Manual, _MIP4Adapt_ offers several complementary support services to help regions and local authorities strengthen stakeholder and citizen engagement in practice.
+
+-   The [Stakeholder and Citizen Engagement Training Programme](https://futurium.ec.europa.eu/en/eu-mission-adaptation-community/events/stakeholder-and-citizen-engagement-training-programme-events-organised-mip4adapt) (material and recordings available).
+    
+-   [Open Call for Support to Citizen Events](https://climate-adapt.eea.europa.eu/en/mission/news/news/2025-mip4adapt-open-call-for-support-to-citizen-events) — five days of expert support to co-design and deliver impactful events
+    
+-   [Technical Assistance](https://climate-adapt.eea.europa.eu/en/mission/community-of-practice/technical-assistance) to Charter Signatories, supporting regions in delivering community-level events (CLEs), directly engaging with stakeholders and citizens to develop and implement their adaptation plans guided by MIP4Adapt and Member State facilitators:
+    
+    -   Improve climate risk communication.
+        
+    -   Design sustained engagement strategies.
+        
+    -   Provide opportunities for inclusive dialogue.
+        
+    -   Mobilise communities for action.
+        
+
+Learn more via the [Helpdesk](https://ec.europa.eu/eusurvey/runner/MIP4AdaptHelpDesk23) and join the Mission on Adaptation CoP via [Futurium](https://futurium.ec.europa.eu/en/eu-mission-adaptation-community).

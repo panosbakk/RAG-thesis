@@ -2,3 +2,5 @@ numpy
 pypdfium2
 requests
 streamlit
+openpyxl
+ollama

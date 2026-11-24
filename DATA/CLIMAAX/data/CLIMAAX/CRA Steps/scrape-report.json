@@ -1,0 +1,221 @@
+{
+  "startedAt": "2026-11-18T12:50:34.904Z",
+  "startUrl": "https://handbook.climaax.eu/notebooks/workflows/floods.html",
+  "discovered": 21,
+  "selected": 21,
+  "saved": [
+    {
+      "title": "What is the CLIMAAX Framework?",
+      "url": "https://handbook.climaax.eu/CRA_steps/framework.html",
+      "file": "What is the CLIMAAX Framework-.md",
+      "images": 1,
+      "tables": 0,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 4052
+    },
+    {
+      "title": "Before you start",
+      "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/beforeyoustart.html",
+      "file": "Before you start/index.md",
+      "images": 1,
+      "tables": 0,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 6932
+    },
+    {
+      "title": "Principles",
+      "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/principles.html",
+      "file": "Before you start/Principles.md",
+      "images": 1,
+      "tables": 0,
+      "figures": 1,
+      "codeBlocks": 0,
+      "articleTextLength": 3080
+    },
+    {
+      "title": "Technical choices",
+      "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/technical_choices.html",
+      "file": "Before you start/Technical choices.md",
+      "images": 1,
+      "tables": 0,
+      "figures": 1,
+      "codeBlocks": 0,
+      "articleTextLength": 13734
+    },
+    {
+      "title": "Participatory processes",
+      "url": "https://handbook.climaax.eu/CRA_steps/beforeyoustart/participatory_processes.html",
+      "file": "Before you start/Participatory processes.md",
+      "images": 1,
+      "tables": 1,
+      "figures": 4,
+      "codeBlocks": 0,
+      "articleTextLength": 14006
+    },
+    {
+      "title": "Scoping",
+      "url": "https://handbook.climaax.eu/CRA_steps/scoping/scoping.html",
+      "file": "Scoping.md",
+      "images": 2,
+      "tables": 0,
+      "figures": 3,
+      "codeBlocks": 0,
+      "articleTextLength": 6496
+    },
+    {
+      "title": "Risk Exploration",
+      "url": "https://handbook.climaax.eu/CRA_steps/exploration/risk_exploration.html",
+      "file": "Risk Exploration.md",
+      "images": 1,
+      "tables": 0,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 8372
+    },
+    {
+      "title": "Risk Analysis",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/risk_analysis.html",
+      "file": "Risk Analysis/index.md",
+      "images": 2,
+      "tables": 0,
+      "figures": 3,
+      "codeBlocks": 0,
+      "articleTextLength": 3343
+    },
+    {
+      "title": "CRA Datasets",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/datasets.html",
+      "file": "Risk Analysis/CRA Datasets/index.md",
+      "images": 2,
+      "tables": 0,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 3641
+    },
+    {
+      "title": "Hazard datasets",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/hazard_data.html",
+      "file": "Risk Analysis/CRA Datasets/Hazard datasets.md",
+      "images": 27,
+      "tables": 0,
+      "figures": 1,
+      "codeBlocks": 1,
+      "articleTextLength": 19558
+    },
+    {
+      "title": "Exposure datasets",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/exposure_data.html",
+      "file": "Risk Analysis/CRA Datasets/Exposure datasets.md",
+      "images": 4,
+      "tables": 3,
+      "figures": 4,
+      "codeBlocks": 0,
+      "articleTextLength": 11314
+    },
+    {
+      "title": "Vulnerability datasets",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/vulnerability_data.html",
+      "file": "Risk Analysis/CRA Datasets/Vulnerability datasets.md",
+      "images": 2,
+      "tables": 3,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 8952
+    },
+    {
+      "title": "Uncertainties in exposure and vulnerability datasets",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/uncertainties.html",
+      "file": "Risk Analysis/CRA Datasets/Uncertainties in exposure and vulnerability datasets.md",
+      "images": 0,
+      "tables": 0,
+      "figures": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 6984
+    },
+    {
+      "title": "Use of scenarios in CRA",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios.html",
+      "file": "Risk Analysis/Use of scenarios in CRA/index.md",
+      "images": 0,
+      "tables": 0,
+      "figures": 0,
+      "codeBlocks": 0,
+      "articleTextLength": 6366
+    },
+    {
+      "title": "Climate scenarios in the CLIMAAX Toolbox",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios/toolbox.html",
+      "file": "Risk Analysis/Use of scenarios in CRA/Climate scenarios in the CLIMAAX Toolbox.md",
+      "images": 2,
+      "tables": 1,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 7345
+    },
+    {
+      "title": "Model choice, custom scenarios and storylines",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios/develop.html",
+      "file": "Risk Analysis/Use of scenarios in CRA/Model choice, custom scenarios and storylines.md",
+      "images": 3,
+      "tables": 0,
+      "figures": 3,
+      "codeBlocks": 0,
+      "articleTextLength": 7712
+    },
+    {
+      "title": "Exercise",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/scenarios/excercise.html",
+      "file": "Risk Analysis/Use of scenarios in CRA/Exercise.md",
+      "images": 6,
+      "tables": 0,
+      "figures": 6,
+      "codeBlocks": 0,
+      "articleTextLength": 7335
+    },
+    {
+      "title": "Risk workflows",
+      "url": "https://handbook.climaax.eu/CRA_steps/analysis/workflows.html",
+      "file": "Risk Analysis/Risk workflows.md",
+      "images": 1,
+      "tables": 2,
+      "figures": 1,
+      "codeBlocks": 0,
+      "articleTextLength": 6250
+    },
+    {
+      "title": "Key Risk Assessment",
+      "url": "https://handbook.climaax.eu/CRA_steps/key_risks/key_risks_assessment.html",
+      "file": "Key Risk Assessment.md",
+      "images": 3,
+      "tables": 1,
+      "figures": 4,
+      "codeBlocks": 0,
+      "articleTextLength": 9155
+    },
+    {
+      "title": "Monitoring and Evaluation",
+      "url": "https://handbook.climaax.eu/CRA_steps/monitoring/monitoring.html",
+      "file": "Monitoring and Evaluation.md",
+      "images": 1,
+      "tables": 2,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 8326
+    },
+    {
+      "title": "Integration in Climate Risk Management",
+      "url": "https://handbook.climaax.eu/CRA_steps/CRM.html",
+      "file": "Integration in Climate Risk Management.md",
+      "images": 2,
+      "tables": 0,
+      "figures": 2,
+      "codeBlocks": 0,
+      "articleTextLength": 7333
+    }
+  ],
+  "skipped": [],
+  "failed": [],
+  "finishedAt": "2026-11-18T12:51:15.247Z"
+}
