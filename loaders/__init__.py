@@ -1,3 +1,5 @@
-from .file_loaders import load_files, load_md_file, load_pdf, load_xlsx_file
-
-__all__ = ["load_files", "load_pdf", "load_md", "load_xlsx_file"]
+# loaders/__init__.py
+from .base_loader import BaseLoader
+from .pdf_loader import PDFLoader
+from .markdown_loader import MarkdownLoader 
+from .excel_loader import ExcelLoader
