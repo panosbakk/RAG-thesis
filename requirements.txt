@@ -4,3 +4,5 @@ requests
 streamlit
 openpyxl
 ollama
+torch
+transformers
