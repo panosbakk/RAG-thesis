@@ -1,0 +1,3 @@
+{
+  "response": "The text is to be decomposed into atomic propositions.  \nEach proposition must be short, factual, and self-contained.  \nPronouns and ambiguous references must be resolved using the passage context.  \nOutput only one proposition per line.  \nNo bullets, numbers, or commentary are allowed."
+}

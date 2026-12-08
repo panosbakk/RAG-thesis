@@ -33,7 +33,7 @@ class PropositionChunker(BaseChunker):
     _LIST_MARKER_RE = re.compile(r"^\s*(?:(?:[-*•]+|\(?\d+[.)])\s+)+")
     _SENTENCE_RE = re.compile(r"(?<=[.!?])\s+")
 
-    def __init__(self, max_words, min_words, llm):
+    def __init__(self, max_words, min_words, llm=None):
         """
         Args:
             max_words: Maximum words of a passage sent to the LLM in one request.

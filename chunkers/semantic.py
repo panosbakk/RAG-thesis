@@ -27,9 +27,23 @@ class SemanticChunker(BaseChunker):
         self.threshold = threshold
 
     def _chunk(self, text, source):
+        """
+        Split text into semantic chunks based on sentence similarity and max_words.
+
+        Args:
+            text: Source text to split into chunks.
+            source: Document source identifier.
+
+        Returns:
+            List of Chunk instances created from grouped sentences.
+        """
         sentences = [s.strip() for s in self._SENTENCE_RE.split(text.strip()) if s.strip()]
+        if not sentences:
+            return []
+
         groups = self._group_sentences(sentences)
-        return self._make_chunks(source, (" ".join(group for group in groups)))
+        blocks = [" ".join(group).strip() for group in groups if " ".join(group).strip()]
+        return self._make_chunks(source, blocks)
 
     def _group_sentences(self, sentences):
         """Walk through the sentences and start a new group wherever the topic changes."""
@@ -40,7 +54,7 @@ class SemanticChunker(BaseChunker):
             similarity = self._jaccard(prev_tokens, tokens)
             group_words = sum(len(s.split()) for s in groups[-1])
             if similarity < self.threshold or group_words + len(sentence.split()) > self.max_words:
-                groups.append(sentence) #topic change or full group -> start a new group
+                groups.append([sentence]) #topic change or full group -> start a new group
             else:
                 groups[-1].append(sentence) #same topic -> extend the current group
             prev_tokens = tokens

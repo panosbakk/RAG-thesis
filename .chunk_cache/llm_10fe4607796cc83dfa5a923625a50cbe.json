@@ -1,0 +1,3 @@
+{
+  "response": "ERA5-Land has higher horizontal resolution than ERA5.  \nERA5-Land covers only land areas.  \nERA5-Land parameter uncertainty can be accessed using equivalent ERA5 fields.  \nERA5-Land provides hourly data.  \nERA5-Land has temporal coverage from 1940 to near-present.  \nERA5-Land has spatial coverage globally.  \nERA5-Land has resolution of 0.25° horizontal.  \nCERRA provides hourly data.  \nCERRA has temporal coverage from 1950 to near-present.  \nCERRA has spatial coverage globally.  \nCERRA has resolution of 0.1° horizontal."
+}

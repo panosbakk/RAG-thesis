@@ -1,0 +1,3 @@
+{
+  "response": "The spatial and temporal coverage of station data can be incomplete.  \nHighly local events, such as precipitation extremes, may be missed by the network.  \nSatellites in a polar orbit can provide high spatial resolution.  \nSatellites in a polar orbit can cover large areas in general.  \nSatellites in a polar orbit pass infrequently over a specific area.  \nGeostationary satellites provide temporally continuous coverage.  \nGeostationary satellites provide coverage of areas in their field of view.  \nGeostationary satellites often have lower spatial resolution.  \nGeostationary satellites have non-favourable viewing angles at higher latitudes."
+}

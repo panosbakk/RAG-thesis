@@ -1,0 +1,3 @@
+{
+  "response": "Data selection should be aligned with the spatial scale of the analysis.  \nFor a Europe-wide CRA, datasets available for all European countries are needed.  \nThese data often lack local spatial detail.  \nThis makes them less suitable for regional- to local-scale CRA.  \nTherefore, it is advisable to collect high-resolution data.  \nHigh-resolution data can be collected from national or regional statistics offices.  \nHigh-resolution data can be collected from environmental protection agencies.  \nWhenever possible, high-resolution data should be collected."
+}

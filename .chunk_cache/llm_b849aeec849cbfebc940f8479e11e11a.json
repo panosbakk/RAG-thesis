@@ -1,0 +1,3 @@
+{
+  "response": "The WRI Aqueduct Floods Hazard Maps dataset provides gridded inundation depth data in meters.  \nThe dataset corresponds to extreme flood events with return periods of 2, 5, 10, 25, 50, 100, 250, 500, and 1000 years.  \nThe dataset includes multiple climate scenarios: RCP4.5 and RCP8.5.  \nThe dataset includes projection time horizons: 2030, 2050, and 2080.  \nThe dataset is based on 5 climate models.  \nThe dataset is global in scope.  \nThe dataset has a large degree of uncertainty.  \nThe dataset is available at https://www.wri.org/data/aqueduct-floods-hazard-maps.  \nThe methodology documentation is available at https://www.wri.org/research/aqueduct-floods-methodology.  \nThe temporal coverage of the dataset is not specified in the provided text."
+}

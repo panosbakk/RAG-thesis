@@ -1,0 +1,3 @@
+{
+  "response": "A range of population datasets are available.  \nThe satellite-based Global Human Settlement Layer (GHSL) population data GHS-POP is available.  \nGHS-POP data are available at 100m/3arcsec and 1km/30arcsec.  \nGHS-POP data cover the period from 1975 to 2030.  \nGHS-POP data are available in 5-year time steps.  \nGHS-POP spatially disaggregates census unit-level population numbers.  \nGHS-POP uses built-up land derived from satellite imagery.  \nWorldPop provides population data in annual time steps.  \nWorldPop data cover the period from 2000 to 2020.  \nWorldPop uses a Random Forest modelling approach."
+}

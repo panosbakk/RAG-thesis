@@ -1,0 +1,3 @@
+{
+  "response": "CMIP6 is the Coupled Model Intercomparison Project phase 6.  \nCMIP6 includes global climate model simulations.  \nCMIP6 provides daily and monthly projections of historical and future climate.  \nCMIP6 includes a large number of experiments and models.  \nCMIP6 uses different greenhouse gas emission scenarios.  \nThe dataset is available at https://doi.org/10.24381/cds.c866074c.  \nTemporal coverage of CMIP6 is 1850-2014 for historical data and 2015-2100 for future data.  \nScenarios in CMIP6 include SSP1-1.9, SSP1-2.6, SSP4-3.4, SSP5-3.4OS, SSP2-4.5, SSP4-6.0, SSP3-7.0, and SSP5-8.5.  \nSpatial coverage of CMIP6 is global.  \nResolution of CMIP6 depends on the model.  \nCMIP5 is a previous version of the project."
+}

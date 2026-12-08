@@ -10,11 +10,11 @@ or, for a single text:
 
 LLM-based strategies ("proposition", "raptor") take an `llm=LLMClient(...)` option.
 """
-
+import inspect
 from .base_chunker import BaseChunker, Chunk, tokenize
 from .fixed import FixedChunker
 from .proposition import PropositionChunker
-from .recursive import RecursiveChunker
+from .recursive import RecursiveChunker, DEFAULT_SEPARATORS
 from .semantic import SemanticChunker
 
 # Strategy name -> class. To add a strategy: write the subclass and register it here.
@@ -34,11 +34,14 @@ def create_chunker(strategy, **options):
 
     Args:
         strategy: One of CHUNK_STRATEGIES.
-        **options: Constructor arguments of that strategy (max_words, overlap, llm, ...).
-                   Anything left out uses the strategy's own default.
+        **options: Constructor arguments of that strategy (max_words, overlap, min_words, separators, llm, ...).
+                   Anything left out uses sensible strategy defaults.
 
     Raises:
         ValueError: if the strategy name is unknown.
+
+    Returns:
+        Configured chunker instance.
     """
     try:
         chunker_class = CHUNKERS[strategy]
@@ -46,4 +49,25 @@ def create_chunker(strategy, **options):
         raise ValueError(
             f"Unsupported chunking strategy: {strategy!r}. Choose one of {CHUNK_STRATEGIES}"
         ) from None
-    return chunker_class(**options)
+
+    defaults = {
+        "max_words": 250,
+        "overlap": 45,
+        "min_words": 10,
+        "separators": DEFAULT_SEPARATORS,
+    }
+    merged = {**defaults, **options}
+
+    sig = inspect.signature(chunker_class.__init__)
+    params = sig.parameters
+    accepts_kwargs = any(
+        p.kind == inspect.Parameter.VAR_KEYWORD for p in params.values()
+    )
+
+    if accepts_kwargs:
+        filtered = merged
+    else:
+        allowed_keys = {name for name in params if name != "self"}
+        filtered = {k: v for k, v in merged.items() if k in allowed_keys}
+
+    return chunker_class(**filtered)
