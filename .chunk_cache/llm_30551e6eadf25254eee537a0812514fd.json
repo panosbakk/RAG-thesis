@@ -1,0 +1,3 @@
+{
+  "response": "GHS-POP is a population dataset that provides spatial distribution based on built-up land, available at a pan-European scale with a temporal resolution from 1975 to 2030 in 5-year time steps. It is lightly modelled based on census data and Landsat imagery, and it spatially disaggregates census unit-level population numbers with the help of built-up land derived from satellite imagery."
+}

@@ -1,11 +1,12 @@
 from pathlib import Path
 import inspect
-
+import logging
 from .base_loader import BaseLoader
 from .excel_loader import ExcelLoader
 from .markdown_loader import MarkdownLoader
 from .pdf_loader import PDFLoader
 
+logger = logging.getLogger(__name__)
 SUPPORTED_EXTENSIONS = {".pdf", ".md", ".xlsx"}
 
 
@@ -67,6 +68,9 @@ def _normalize_loaded_items(loaded, rel_source):
     return normalized
 
 
+
+
+
 def load_files(data_dir, recursive=True, max_files=None, extensions=None):
     """
     Load supported documents from a directory, optionally limiting the number of files.
@@ -82,6 +86,7 @@ def load_files(data_dir, recursive=True, max_files=None, extensions=None):
     """
     root = Path(data_dir)
     if not root.exists() or not root.is_dir():
+        logger.warning("Dataset directory does not exist or is not a directory: %s", root)
         return []
 
     allowed_exts = {ext.lower() for ext in (extensions or SUPPORTED_EXTENSIONS)}
@@ -90,6 +95,15 @@ def load_files(data_dir, recursive=True, max_files=None, extensions=None):
 
     if max_files is not None:
         files = files[:max_files]
+
+    selected_sources = [str(p.relative_to(root)) for p in files]
+    logger.info(
+        "Selected %d file(s) from %s (max_files=%s): %s",
+        len(files),
+        root,
+        max_files,
+        selected_sources,
+    )
 
     documents = []
     for file_path in files:
@@ -116,7 +130,8 @@ def load_files(data_dir, recursive=True, max_files=None, extensions=None):
         else:
             loaded = loader.load(str(file_path))
 
-        documents.extend(_normalize_loaded_items(loaded, rel_source))
-        
+        normalized = _normalize_loaded_items(loaded, rel_source)
+        logger.debug("Loaded %d item(s) from %s", len(normalized), rel_source)
+        documents.extend(normalized)
 
     return documents

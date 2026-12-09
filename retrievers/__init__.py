@@ -71,15 +71,26 @@ def create_retriever(retriever_name, embedder=None, **options):
 
     if retriever_name == "colbert":
         colbert_opts = {
-            "query_max_tokens": 32,
-            "normalize_tokens": True,
+            "query_maxlen": 32,
         }
-        if embedder is not None and "query_token_encoder" not in options and "doc_token_encoder" not in options:
-            adapter = _default_token_adapter(embedder)
-            colbert_opts["query_token_encoder"] = adapter
-            colbert_opts["doc_token_encoder"] = adapter
+        if isinstance(embedder, str):
+            colbert_opts["model_name"] = embedder
         colbert_opts.update(options)
-        return ColBERTRetriever(**colbert_opts)
+        if "query_max_tokens" in colbert_opts and "query_maxlen" not in options:
+            colbert_opts["query_maxlen"] = colbert_opts.pop("query_max_tokens")
+        else:
+            colbert_opts.pop("query_max_tokens", None)
+
+        allowed_keys = {
+            "model_name",
+            "dim",
+            "query_maxlen",
+            "doc_maxlen",
+            "mask_punctuation",
+            "device",
+        }
+        filtered_opts = {k: v for k, v in colbert_opts.items() if k in allowed_keys}
+        return ColBERTRetriever(**filtered_opts)
 
     if retriever_name == "hybrid":
         bm25 = BM25Retriever(

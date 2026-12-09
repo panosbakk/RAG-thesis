@@ -88,19 +88,23 @@ class DPRRetriever(BaseRetriever):
 
     def _normalize_vectors(self, vectors):
         """
-        Normalize rows of a 2D array with L2 norm.
+        Normalize rows of a 2D array with L2 norm safely.
 
         Args:
             vectors: 2D numpy array of embeddings.
 
         Returns:
-            L2-normalized 2D numpy array.
+            L2-normalized float32 2D numpy array.
         """
-        if vectors.size == 0:
-            return vectors
-        norms = np.linalg.norm(vectors, axis=1, keepdims=True)
-        norms = np.clip(norms, a_min=1e-12, a_max=None)
-        return vectors / norms
+        arr = np.asarray(vectors, dtype=np.float32)
+        if arr.size == 0:
+            return arr
+        arr = np.nan_to_num(arr, nan=0.0, posinf=0.0, neginf=0.0)
+        norms = np.linalg.norm(arr, axis=1, keepdims=True)
+        safe_mask = norms > 1e-12
+        out = np.zeros_like(arr, dtype=np.float32)
+        np.divide(arr, norms, out=out, where=safe_mask)
+        return out
 
     def _encode_with_external_embedder(self, texts, is_query=False):
         """
@@ -153,12 +157,11 @@ class DPRRetriever(BaseRetriever):
             attention_mask=encoded["attention_mask"],
         )
 
-        # DPR uses the representation at the [CLS] token position (index 0)
-        cls_emb = outputs.last_hidden_state[:, 0, :]
+        cls_emb = outputs.last_hidden_state[:, 0, :].detach().cpu().numpy().astype(np.float32)
+        cls_emb = np.nan_to_num(cls_emb, nan=0.0, posinf=0.0, neginf=0.0)
         if self.normalize:
-            cls_emb = torch.nn.functional.normalize(cls_emb, p=2, dim=-1)
-
-        return cls_emb.cpu().numpy()
+            cls_emb = self._normalize_vectors(cls_emb)
+        return cls_emb
 
     @torch.no_grad()
     def _encode_queries(self, queries):
@@ -244,7 +247,15 @@ class DPRRetriever(BaseRetriever):
         if not self.chunks or self.passage_embeddings is None or top_k <= 0:
             return []
 
-        query_emb = self._encode_queries([query])[0]
-        scores = self.passage_embeddings @ query_emb
+        query_emb = np.asarray(self._encode_queries([query])[0], dtype=np.float32)
+        passage_emb = np.asarray(self.passage_embeddings, dtype=np.float32)
+
+        query_emb = np.nan_to_num(query_emb, nan=0.0, posinf=0.0, neginf=0.0)
+        passage_emb = np.nan_to_num(passage_emb, nan=0.0, posinf=0.0, neginf=0.0)
+
+        with np.errstate(divide="ignore", over="ignore", invalid="ignore"):
+            scores = passage_emb @ query_emb
+
+        scores = np.nan_to_num(scores, nan=-np.inf, posinf=np.finfo(np.float32).max, neginf=-np.finfo(np.float32).max)
         top_indices = np.argsort(-scores)[:top_k]
         return [self.chunks[i] for i in top_indices]

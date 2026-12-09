@@ -20,18 +20,6 @@ class HybridBM25DPRRetriever(BaseRetriever):
         rrf_k=60,
         candidate_multiplier=2,
     ):
-        """
-        Initialize the hybrid BM25 + DPR retriever.
-
-        Args:
-            bm25_retriever: Lexical retriever instance implementing BaseRetriever.
-            dpr_retriever: Dense DPR retriever instance implementing BaseRetriever.
-            fusion_method: Score fusion strategy ("linear", "normalized_linear", or "rrf").
-            alpha: Weight of DPR vs BM25 in [0.0, 1.0] when fusion_method is "normalized_linear" or "rrf".
-            bm25_weight: Multiplier lambda applied to BM25 scores in "linear" mode (as in the DPR paper).
-            rrf_k: Rank smoothing constant used when fusion_method is "rrf".
-            candidate_multiplier: Factor multiplied by top_k to fetch candidates from each retriever.
-        """
         if fusion_method not in {"linear", "normalized_linear", "rrf"}:
             raise ValueError(
                 "fusion_method must be one of 'linear', 'normalized_linear', or 'rrf'"
@@ -51,15 +39,6 @@ class HybridBM25DPRRetriever(BaseRetriever):
         self.chunks = []
 
     def _chunk_key(self, chunk):
-        """
-        Build a hashable lookup key for a chunk dictionary or raw value.
-
-        Args:
-            chunk: Chunk dictionary or raw object.
-
-        Returns:
-            Hashable identifier for matching chunks across retrievers.
-        """
         if isinstance(chunk, dict):
             return (
                 chunk.get("source", ""),
@@ -69,42 +48,24 @@ class HybridBM25DPRRetriever(BaseRetriever):
         return id(chunk)
 
     def _normalize_scores(self, score_map):
-        """
-        Min-max normalize a dictionary of chunk scores into [0.0, 1.0].
-
-        Args:
-            score_map: Mapping from chunk key to raw relevance score.
-
-        Returns:
-            Dictionary with normalized scores in [0.0, 1.0].
-        """
         if not score_map:
             return {}
 
-        values = np.array(list(score_map.values()), dtype=float)
+        cleaned = {
+            key: float(val) if np.isfinite(val) else 0.0
+            for key, val in score_map.items()
+        }
+        values = np.array(list(cleaned.values()), dtype=np.float64)
         min_val = float(np.min(values))
         max_val = float(np.max(values))
 
-        if max_val == min_val:
-            return {key: 1.0 for key in score_map}
+        if not np.isfinite(min_val) or not np.isfinite(max_val) or max_val == min_val:
+            return {key: 1.0 for key in cleaned}
 
-        return {
-            key: (float(val) - min_val) / (max_val - min_val)
-            for key, val in score_map.items()
-        }
+        span = max_val - min_val
+        return {key: (val - min_val) / span for key, val in cleaned.items()}
 
     def _score_from_bm25(self, query, num_candidates):
-        """
-        Compute rank-decay scores for BM25 candidates when underlying BM25
-        retriever returns ordered chunks without raw score exposure.
-
-        Args:
-            query: Search query string.
-            num_candidates: Number of top BM25 candidates to retrieve.
-
-        Returns:
-            Tuple of (score_by_key, chunk_by_key).
-        """
         hits = self.bm25_retriever.retrieve(query, top_k=num_candidates)
         score_by_key = {}
         chunk_by_key = {}
@@ -113,22 +74,41 @@ class HybridBM25DPRRetriever(BaseRetriever):
         for rank, chunk in enumerate(hits):
             key = self._chunk_key(chunk)
             chunk_by_key[key] = chunk
-            # Decreasing score by rank position so higher rank always scores higher
             score_by_key[key] = float(total - rank) / float(total)
 
         return score_by_key, chunk_by_key
 
+    def _compute_dpr_scores(self, query):
+        passage_raw = getattr(self.dpr_retriever, "passage_embeddings", None)
+        dpr_chunks = getattr(self.dpr_retriever, "chunks", None)
+        if passage_raw is None or not dpr_chunks:
+            return None
+
+        encoded = self.dpr_retriever._encode_queries([query])
+        if encoded is None or len(encoded) == 0:
+            return None
+
+        passage_emb = np.asarray(passage_raw, dtype=np.float32)
+        query_emb = np.asarray(encoded[0], dtype=np.float32).reshape(-1)
+
+        if passage_emb.ndim != 2 or passage_emb.shape[0] != len(dpr_chunks):
+            return None
+        if passage_emb.shape[1] != query_emb.shape[0]:
+            return None
+
+        passage_emb = np.nan_to_num(passage_emb, nan=0.0, posinf=0.0, neginf=0.0)
+        query_emb = np.nan_to_num(query_emb, nan=0.0, posinf=0.0, neginf=0.0)
+
+        with np.errstate(divide="ignore", over="ignore", invalid="ignore"):
+            all_scores = passage_emb @ query_emb
+
+        all_scores = np.nan_to_num(all_scores, nan=0.0, posinf=0.0, neginf=0.0)
+        return {
+            self._chunk_key(dpr_chunks[idx]): float(all_scores[idx])
+            for idx in range(len(dpr_chunks))
+        }
+
     def _score_from_dpr(self, query, num_candidates):
-        """
-        Compute inner-product scores (and rank-decay fallback) for DPR candidates.
-
-        Args:
-            query: Search query string.
-            num_candidates: Number of top DPR candidates to retrieve.
-
-        Returns:
-            Tuple of (score_by_key, chunk_by_key).
-        """
         hits = self.dpr_retriever.retrieve(query, top_k=num_candidates)
         score_by_key = {}
         chunk_by_key = {}
@@ -136,22 +116,16 @@ class HybridBM25DPRRetriever(BaseRetriever):
         if not hits:
             return score_by_key, chunk_by_key
 
-        if hasattr(self.dpr_retriever, "_encode_queries") and getattr(
-            self.dpr_retriever, "passage_embeddings", None
-        ) is not None:
-            query_emb = self.dpr_retriever._encode_queries([query])[0]
-            all_scores = self.dpr_retriever.passage_embeddings @ query_emb
-            indexed_scores = {
-                self._chunk_key(self.dpr_retriever.chunks[idx]): float(all_scores[idx])
-                for idx in range(len(self.dpr_retriever.chunks))
-            }
-            for chunk in hits:
-                key = self._chunk_key(chunk)
-                chunk_by_key[key] = chunk
-                if key in indexed_scores:
-                    score_by_key[key] = indexed_scores[key]
-            if score_by_key:
-                return score_by_key, chunk_by_key
+        if hasattr(self.dpr_retriever, "_encode_queries"):
+            indexed_scores = self._compute_dpr_scores(query)
+            if indexed_scores:
+                for chunk in hits:
+                    key = self._chunk_key(chunk)
+                    chunk_by_key[key] = chunk
+                    if key in indexed_scores:
+                        score_by_key[key] = indexed_scores[key]
+                if score_by_key:
+                    return score_by_key, chunk_by_key
 
         total = len(hits)
         for rank, chunk in enumerate(hits):
@@ -162,16 +136,6 @@ class HybridBM25DPRRetriever(BaseRetriever):
         return score_by_key, chunk_by_key
 
     def _fuse(self, bm25_scores, dpr_scores):
-        """
-        Combine BM25 and DPR scores using the configured fusion strategy.
-
-        Args:
-            bm25_scores: Dictionary mapping chunk key to BM25 score.
-            dpr_scores: Dictionary mapping chunk key to DPR score.
-
-        Returns:
-            Dictionary mapping chunk key to fused relevance score.
-        """
         all_keys = set(bm25_scores) | set(dpr_scores)
         fused = {}
 
@@ -192,7 +156,6 @@ class HybridBM25DPRRetriever(BaseRetriever):
                 )
             return fused
 
-        # Reciprocal Rank Fusion (RRF) based on descending score order
         bm25_ranked = sorted(bm25_scores.items(), key=lambda item: item[1], reverse=True)
         dpr_ranked = sorted(dpr_scores.items(), key=lambda item: item[1], reverse=True)
 
@@ -205,27 +168,11 @@ class HybridBM25DPRRetriever(BaseRetriever):
         return fused
 
     def index(self, chunks):
-        """
-        Index the chunks of your documents.
-
-        Args:
-            chunks: The chunks to index.
-        """
         self.chunks = list(chunks)
         self.bm25_retriever.index(self.chunks)
         self.dpr_retriever.index(self.chunks)
 
     def retrieve(self, query, top_k=5):
-        """
-        Retrieve the most relevant documents for a given query.
-
-        Args:
-            query: The query to search for.
-            top_k: The number of documents to return.
-
-        Returns:
-            A list of the most relevant documents, in order of relevance.
-        """
         if not self.chunks or top_k <= 0:
             return []
 
